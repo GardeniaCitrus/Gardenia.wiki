@@ -1,4 +1,4 @@
-Welcome to the Gardenia wiki!
+[1](https://github.com/GardeniaCitrus/Gardenia/wiki/Home/_edit)Welcome to the Gardenia wiki!
 |Name      |Title|Role  |Power(H/L)  |Interest(H/L)|Requirement|Communication
 |----------|-|------|-----------|--|--|-|
 |Mark|manager|Sponsor|H|H|Finish implementing GDPR compliant checkouts by end of Q3|daily email
